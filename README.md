@@ -1,2 +1,4 @@
-# tinytastic
-Really cheap Meshtastic node
+# tinytasic
+This is a cheap, tiny meshtastic node.
+
+Price to beat: $30
